@@ -134,9 +134,19 @@ looked like a leak. So we blocked all traffic outside the VPN, and then switched
 
 The traffic had been inside the VPN. The website only remembered the address from the start of the connection.
 
-**The first seconds.** If Firefox looked up Netflix's name at the very moment the VPN connected, that lookup was lost. It
-failed after 12 seconds, and Firefox's own log shows that it then remembers "unknown host" for 60 seconds. Hence the advice to
-wait a little before opening Netflix.
+**Closing old connections for the browser.** A program with administrator rights can end every connection from before the VPN,
+so that the browser has to open new ones. We tried that on the same server, with the browser left open:
+
+| | Chrome | Firefox |
+|---|---|---|
+| Old connections closed, busy page | Japan after 5 seconds | No answer at first, then Japan after 73 seconds |
+| Old connections closed, idle page | not tested | No answer at first, then Japan after 76 seconds |
+| Nothing closed, busy page | not repeated here | No answer for the 73 seconds we watched |
+
+Firefox never showed the home country once the old connections were closed. The wait isn't caused by closing them, as the last
+row shows. Firefox's own log explains it: a lookup of Netflix's name, begun while the VPN was still connecting, was lost. It
+failed after 12 seconds, and Firefox then remembers "unknown host" for 60 seconds. These are single runs, so take the seconds as
+approximate. Closing the browser before connecting avoids the wait.
 
 **Result:** close the browser, connect, wait a moment, open it.
 

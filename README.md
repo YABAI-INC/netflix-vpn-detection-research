@@ -24,7 +24,7 @@ Do these in order. Each step removes one cause of failure that we saw or that Ne
 3. **Close the browser completely.** All windows, not only the Netflix tab. Restarting the computer does the same, but isn't
    needed.
 4. **Connect the VPN, then wait about 10 seconds.** Right after connecting, looking up names may still fail, and Firefox
-   remembers such a failure for a minute.
+   remembers such a failure for a minute. A Firefox left open can show nothing for over a minute for this reason.
 5. **Open the browser and check the country** at [fast.com](https://fast.com) ("Show more info"). If it shows your real
    country, repeat from step 3.
 6. **Open Netflix and look for a title that only that country has.** Then reload once after a few seconds. The first answer
