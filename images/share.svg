@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>How often each profile was let in</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How often each profile was let in</text>
+<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">The same 21 Japanese VPN addresses for all three</text>
+<text x="20" y="90" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile A</text>
+<path d="M100 74h376.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
+<text x="490.0" y="90" font-size="13" fill="#191919" text-anchor="start" font-weight="600">21 of 21</text>
+<text x="20" y="130" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile B</text>
+<path d="M100 114h303.6190476190476a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
+<text x="417.6190476190476" y="130" font-size="13" fill="#191919" text-anchor="start" font-weight="600">17 of 21</text>
+<text x="20" y="170" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile C</text>
+<path d="M100 154h140.76190476190476a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
+<text x="254.76190476190476" y="170" font-size="13" fill="#191919" text-anchor="start" font-weight="600">8 of 21</text>
+<path d="M100 64V188" stroke="#c2c2c2"/></svg>

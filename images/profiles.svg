@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="710" viewBox="0 0 612 710" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>Who sees the whole catalogue, by address</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Who sees the whole Japanese catalogue, by VPN address</text>
+<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Same browser and same account, a few seconds apart</text>
+<text x="228.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">No account</text>
+<text x="332.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile A</text>
+<text x="436.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile B</text>
+<text x="540.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile C</text>
+<text x="20" y="110" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Addresses of the VPN project</text>
+<text x="20" y="135" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .234</text>
+<rect x="177" y="119" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="119" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="119" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="436.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<rect x="489" y="119" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="161" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .236</text>
+<rect x="177" y="145" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="145" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="145" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="145" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="187" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .238</text>
+<rect x="177" y="171" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="171" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="171" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="436.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<rect x="489" y="171" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="213" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .239</text>
+<rect x="177" y="197" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="197" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="197" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="436.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<rect x="489" y="197" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="239" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .240</text>
+<rect x="177" y="223" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="223" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="223" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="436.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<rect x="489" y="223" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="265" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .244</text>
+<rect x="177" y="249" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="249" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="249" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="249" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="292" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Addresses of ordinary internet providers</text>
+<text x="20" y="317" font-size="13" fill="#191919" text-anchor="start" font-weight="400">ICC 1</text>
+<rect x="177" y="301" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="228.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<rect x="281" y="301" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="301" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="301" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="343" font-size="13" fill="#191919" text-anchor="start" font-weight="400">KDDI 2</text>
+<rect x="177" y="327" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="327" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="327" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="327" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="369" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OCN 2</text>
+<rect x="177" y="353" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="353" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="353" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="353" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="395" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OPTAGE 2</text>
+<rect x="177" y="379" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="379" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="379" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="379" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="421" font-size="13" fill="#191919" text-anchor="start" font-weight="400">So-net 2</text>
+<rect x="177" y="405" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="405" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="405" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="405" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="447" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 1</text>
+<rect x="177" y="431" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="431" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="431" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="431" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="473" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 4</text>
+<rect x="177" y="457" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="457" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="457" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="457" width="102" height="24" rx="4" fill="#dc3c3d"/>
+<text x="540.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
+<text x="20" y="499" font-size="13" fill="#191919" text-anchor="start" font-weight="400">KDDI 1</text>
+<rect x="177" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="525" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Netforest 1</text>
+<rect x="177" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="551" font-size="13" fill="#191919" text-anchor="start" font-weight="400">NTT-ME 1</text>
+<rect x="177" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="577" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OCN 1</text>
+<rect x="177" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="603" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OPTAGE 1</text>
+<rect x="177" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="629" font-size="13" fill="#191919" text-anchor="start" font-weight="400">So-net 1</text>
+<rect x="177" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="655" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 2</text>
+<rect x="177" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<text x="20" y="681" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 3</text>
+<rect x="177" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="228.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="281" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="332.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="385" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="436.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
+<rect x="489" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
+<text x="540.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text></svg>
