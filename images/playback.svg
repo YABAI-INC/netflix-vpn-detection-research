@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>Changing the address while a video plays</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Changing the address while a video plays</text>
+<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Boxes: how Netflix treats each address, for that profile</text>
+<text x="20" y="90" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Licensed series, profile C</text>
+<rect x="226" y="72" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="266" y="90" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<text x="522" y="90" font-size="13" fill="#0b6b1b" text-anchor="start" font-weight="600">✓ played on: 9 minutes, 2 episodes</text>
+<text x="20" y="126" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Licensed series, profile C</text>
+<rect x="226" y="108" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="266" y="126" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<rect x="322" y="108" width="80" height="26" rx="4" fill="#fbe1e1"/>
+<text x="362" y="126" font-size="12" fill="#a01f20" text-anchor="middle" font-weight="600">refused</text>
+<text x="314" y="126" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<text x="522" y="126" font-size="13" fill="#a01f20" text-anchor="start" font-weight="600">✕ stopped within seconds</text>
+<text x="20" y="162" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Licensed series, profile C</text>
+<rect x="226" y="144" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="266" y="162" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<rect x="322" y="144" width="80" height="26" rx="4" fill="#fbe1e1"/>
+<text x="362" y="162" font-size="12" fill="#a01f20" text-anchor="middle" font-weight="600">refused</text>
+<text x="314" y="162" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<text x="522" y="162" font-size="13" fill="#a01f20" text-anchor="start" font-weight="600">✕ stopped after 3 to 7 seconds</text>
+<text x="20" y="198" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Licensed anime, profile A</text>
+<rect x="226" y="180" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="266" y="198" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<rect x="322" y="180" width="80" height="26" rx="4" fill="#fbe1e1"/>
+<text x="362" y="198" font-size="12" fill="#a01f20" text-anchor="middle" font-weight="600">refused</text>
+<text x="314" y="198" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<text x="522" y="198" font-size="13" fill="#a01f20" text-anchor="start" font-weight="600">✕ stopped after 6 to 11 seconds</text>
+<text x="20" y="234" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Licensed series, profile A</text>
+<rect x="226" y="216" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="266" y="234" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<rect x="322" y="216" width="80" height="26" rx="4" fill="#ececec"/>
+<text x="362" y="234" font-size="12" fill="#444444" text-anchor="middle" font-weight="600">no VPN</text>
+<text x="314" y="234" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<rect x="418" y="216" width="80" height="26" rx="4" fill="#dff5e2"/>
+<text x="458" y="234" font-size="12" fill="#0b6b1b" text-anchor="middle" font-weight="600">accepted</text>
+<text x="410" y="234" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<text x="522" y="234" font-size="13" fill="#0b6b1b" text-anchor="start" font-weight="600">✓ played on</text>
+<text x="20" y="270" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Netflix's own title, profile C</text>
+<rect x="226" y="252" width="80" height="26" rx="4" fill="#fbe1e1"/>
+<text x="266" y="270" font-size="12" fill="#a01f20" text-anchor="middle" font-weight="600">refused</text>
+<rect x="322" y="252" width="80" height="26" rx="4" fill="#fbe1e1"/>
+<text x="362" y="270" font-size="12" fill="#a01f20" text-anchor="middle" font-weight="600">refused</text>
+<text x="314" y="270" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">→</text>
+<text x="522" y="270" font-size="13" fill="#0b6b1b" text-anchor="start" font-weight="600">✓ played on</text></svg>
