@@ -1,163 +1,180 @@
 # How the detection works
 
-Netflix doesn't publish this. So each statement here says where it comes from: **measured** ([our tests](TESTS.md)),
-**reported** (a source is linked), or **a guess**.
+Netflix doesn't publish how it detects VPNs. Each claim below is therefore marked by origin: **measured** in
+[our tests](TESTS.md), **reported** by a linked source, or our own **hypothesis**.
 
-## Two separate questions
+An address **accepts** a profile if that profile gets the country's full catalogue, and **refuses** it if only the titles
+Netflix can show worldwide are left. "ISP" means an ordinary internet provider, as opposed to a VPN operator.
+
+## Two separate decisions
 
 ```mermaid
 flowchart LR
-    R[Request] --> Q1{Which country is<br>this IP address in?}
-    Q1 --> Q2{Is the address<br>trusted, for this profile?}
-    Q2 -->|yes| A[Whole catalogue of that country]
-    Q2 -->|no| B[Only titles Netflix<br>may show everywhere]
+    R[Request] --> Q1{Which country is<br>the IP address in?}
+    Q1 --> Q2{Does this address<br>accept this profile?}
+    Q2 -->|yes| A[Full catalogue<br>of that country]
+    Q2 -->|no| B[Only titles Netflix<br>can show worldwide]
 ```
 
-**The country** follows the IP address alone. Neither the browser's language nor the name server that was asked changed it, and
-even Netflix's American servers saw us in Japan (measured). To place an address, Netflix is said to use location data from
-internet providers as well as other companies' and its own data. This is according to search excerpts of its
-[documents for providers](https://openconnect.zendesk.com/hc/en-us/articles/38507843294093), which we couldn't open ourselves.
+**Country.** This follows from the IP address alone. Changing the browser's language made no difference, nor did sending the
+request to Netflix's American servers: they still placed us in Japan (measured). To locate an address, Netflix reportedly combines
+location data from ISPs with commercial databases and its own data. We know this only from search excerpts of its
+[documentation for ISPs](https://openconnect.zendesk.com/hc/en-us/articles/38507843294093); we couldn't open the page itself.
 
-**Whether the address is trusted** is the actual VPN detection. If it isn't, there is usually no error message. The titles
-licensed for single countries are just missing. Netflix [says so itself](https://help.netflix.com/en/node/114701): with a VPN
-you may only see what it has worldwide rights for. An error ("You seem to be using a VPN or proxy", code E106) is the
-[other form](https://help.netflix.com/en/node/277). We saw it only while a video was playing, see
-[below](#it-is-checked-again-while-you-watch).
+**Trust.** This is the actual VPN detection, and it usually fails silently. There is no error; titles licensed country by country
+are simply missing. [Netflix confirms this](https://help.netflix.com/en/node/114701): with a VPN, you may see only titles it has
+worldwide rights to. The visible form is the error "You seem to be using a VPN or proxy", which Netflix
+[documents as E106](https://help.netflix.com/en/node/277). We met that message only
+[during playback](#netflix-checks-again-during-playback), with the code M7037-1111.
 
-**Is there a plan that allows VPNs?** No. But Netflix makes a difference: for plans with ads and for live events it says that VPNs
-aren't supported at all. For the others it only warns that you may see fewer titles.
+**Plans.** No plan officially supports VPNs. Netflix rules them out for ad-supported plans and live events, but for other plans
+only warns of a smaller catalogue (reported). Whether the detection itself treats plans differently is unknown.
 
 ## What makes an address suspicious
 
-- **Who it belongs to.** All six addresses of the SoftEther project, which runs VPN Gate, refused our strictest profile. Of 34
-  addresses at ordinary providers, 15 did (measured).
-- **Lists of known VPN addresses.** Researchers of the University of Twente watched six commercial VPNs during
-  2022. Those got past streaming services in two ways: hosting companies that aren't on the lists, and
-  [connections of private homes](https://www.jvdham.nl/research/publications/2303-StrangerVPNs.pdf). They changed their
-  methods all the time (reported).
-- **Home addresses are not safe either.** Since August 2021, Netflix has also
-  [refused addresses of ordinary providers](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/).
-  That hit customers without any VPN (reported). It fits the 15 of 34 above.
-- **Many accounts on one address** is often named as a sign. It is plausible, but we found no proof (a guess).
+- **Its owner.** All six addresses we tested from SoftEther, the project behind VPN Gate, refused profile C, our strictest test.
+  Among ISP addresses, 15 of 34 did (measured).
+- **Lists of known VPN addresses.** Researchers of the University of Twente followed six commercial VPNs through 2022. The
+  VPNs reached streaming services either through hosting companies missing from the lists or through
+  [residential connections](https://www.jvdham.nl/research/publications/2303-StrangerVPNs.pdf), and kept changing their methods
+  (reported).
+- **Not only VPN networks.** Since August 2021, Netflix has also
+  [refused residential addresses](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/),
+  including those of customers who used no VPN (reported). That fits the 15 of 34 above.
+- **Many accounts on one address.** Often named as a signal, and plausible, but we found no evidence for it (hypothesis).
 
-## The profile matters
+## The verdict depends on the profile
 
-This surprised us most, and we found it explained nowhere. In the same browser, a few seconds apart:
+This was our most surprising result, and we found no published explanation. Same browser, same account, same address, a few
+seconds apart:
 
-![Which profile was let in at which address](../images/profiles.svg)
+![For each of 34 addresses, whether it accepted profiles A, B and C. 13 accepted all three, 11 refused only C, 6 refused A and C, 4 refused B and C.](../images/profiles.svg)
 
-- **Each address refuses its own selection of profiles.** The VPN project's addresses let A in and mostly refused B. Six
-  volunteers' addresses did the opposite. C was refused wherever anybody was.
-- **At least one of the three was let in everywhere,** at all 34 addresses.
-- **It stays the same.** Five addresses gave every profile the same answer again some hours later.
-- **It isn't the browser, device, account or connection.** All of those were the same.
-- **It isn't the language or the age of the profile.** B and A use the same language. A profile D, made a minute before, was
-  let in where C was refused, and refused elsewhere.
+Only four patterns occurred at the 34 addresses:
 
-The best explanation we have is a guess: Netflix refuses each suspicious address only for a certain share of profiles, more the
-more it suspects the address. It can't simply be that some profiles are trusted more than others, as A and B changed places.
-For you it means: **try another profile.**
+| Refused | Addresses | Where |
+|---|---|---|
+| Nobody | 13 | ISPs only |
+| C | 11 | Everywhere except Thailand, Mexico and France |
+| B and C | 4 | SoftEther only |
+| A and C | 6 | ISPs in Japan and South Korea only |
 
-> **Corrected.** An earlier version said that the refusals are nested, and that A is never refused. That was true for the
-> first 21 addresses. The next 13 disproved it.
+- **There is no single ranking of trust.** Four addresses accept A and refuse B; six do the reverse. A score per profile compared
+  with a threshold per address can't produce both.
+- **C is always among the refused,** and no address refused all three.
+- **The verdict is stable.** Five addresses revisited hours later gave every profile the same answer.
+- **Browser, device, account and connection don't explain it.** They were identical for all profiles.
+- **Neither does the profile's language, or its age alone.** A and B use the same language. Profile D, only a minute old, was
+  accepted at one address that refused C, and refused at another.
 
-There are earlier signs of it. In 2021 a customer saw only originals on the TV, and
-[everything on the phone](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/),
+Our hypothesis: each suspicious address refuses a certain *share* of profiles, and the more suspicious the address, the larger the
+share. Which profiles fall into it differs between addresses. Whatever the mechanism, the practical advice is the same: **try
+another profile.**
+
+> **Correction.** An earlier version claimed that profiles have a fixed order of trust and that A is never refused. This held for
+> the first 21 addresses. The next 13 disproved it.
+
+Others have seen hints of this. In 2021, a customer got only originals on the TV but
+[the full catalogue on a phone](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/)
 at the same address. The VPN company Surfshark says that a refusal can
 [stick to a profile for 24 to 48 hours](https://support.surfshark.com/hc/en-us/articles/360011843860-How-to-fix-Netflix-streaming-issues).
-We didn't see that: profile C worked at once on a good address, minutes after refusals.
+We saw no such carry-over: minutes after being refused elsewhere, C was accepted at a good address.
 
-## The answer comes late, and is remembered
+## The first answer can be wrong
 
-When a profile came from an address for the first time, the first question was often answered "yes", and the next one, about a
-second later, "no". On a later visit the "no" came at once (measured). So Netflix seems to look the address up in the
-background, let you in meanwhile, and keep the result (a guess). In practice: one title that appears proves nothing until you
-have reloaded.
+When a profile first appeared from an address that refuses it, the first query was often answered "yes" and the next, about a
+second later, "no". On later visits, the "no" came immediately (measured).
 
-## It is checked again while you watch
+This looks like an asynchronous check: Netflix lets you in while it looks up the address in the background, then stores the
+result (hypothesis). In practice, seeing a licensed title proves nothing until you have reloaded the page.
 
-A video that plays can still be stopped. We let videos play and changed the address (measured):
+## Netflix checks again during playback
 
-![What happened when the address changed while a video played](../images/playback.svg)
+Starting a video doesn't settle the matter. We changed the VPN server while videos were playing (measured):
 
-- **It isn't the change itself.** From one accepted address to another, even by way of the real one, the video played on.
-- **It is the new address.** If it is refused for this profile, the video stops within seconds, although half a minute more
-  was already loaded. So the player doesn't just run out of video: Netflix tells it to stop.
-- **Netflix's own productions play on,** even at refused addresses.
-- **On an accepted address nothing happened** in 9 minutes, including the start of the next episode.
+![Seven playback runs. Licensed titles kept playing on accepted addresses and stopped within seconds on refused ones. A Netflix original kept playing on refused addresses.](../images/playback.svg)
 
-So why would a video be stopped when you didn't change anything? Two reasons fit what we measured. The VPN may have reconnected
-through another server, or an old connection from before the VPN has ended. Or the first "yes" was the wrong one described
-above, and the video began before it was taken back. We did not catch this second case during playback.
+- **The change itself is harmless.** Moving from one accepted address to another didn't interrupt the video, even with the real
+  address in between.
+- **The new address is what matters.** If it refuses the profile, a licensed title stops within seconds. In one run, 27 seconds
+  of video were still buffered, so the player hadn't run dry: it was told to stop.
+- **Netflix's own productions keep playing,** even on refused addresses.
+- **On a constant, accepted address, nothing happened** in 9 minutes, including the start of the next episode.
 
-## IPv6 is judged the same way
+Why, then, would a video stop when you changed nothing? Our measurements suggest two possible causes:
 
-Netflix can also be reached over IPv6. We asked through 12 IPv6 and 12 IPv4 addresses of the Tor network, without an account
-(measured). Over both, Netflix named a country for each address, and refused all of them. So IPv6 is no way around the
-detection.
+1. **Your address did change.** The VPN reconnected through another server, or an old connection from before the VPN ended and its
+   replacement went through the VPN.
+2. **The first "yes" was wrong,** as described above, and the video started before it was withdrawn. We didn't catch this
+   happening during playback.
 
-It is a risk, though. Many VPNs only carry IPv4. If your provider gives you IPv6 and the VPN doesn't block it, Netflix gets
-your real address over IPv6, and so your real country.
+## IPv6 is no way around it
 
-## Without an account, the answer is a different one
+Netflix is also reachable over IPv6. We queried it without an account through exits of the Tor network, 12 over IPv6 and 12 over
+IPv4. It assigned a country to every address and refused all 24 (measured). So Netflix does check IPv6 addresses, although Tor
+exits are publicly listed and thus an easy case.
 
-Netflix's public title pages can be opened without an account. They say whether a title is available, and many tools test
-servers this way. But it is only a rough test (measured):
+IPv6 is a risk, however. Many VPNs carry only IPv4. If your ISP provides IPv6 and the VPN doesn't block it, Netflix can see your
+real IPv6 address, and with it your real country.
 
-- All six SoftEther addresses looked fine there, and refused profile C, four of them B as well.
-- One address was refused there, for each of 12 new visitors, while profiles A and B saw everything.
+## Tests without an account mislead
 
-## Your own computer can give you away
+Netflix's public title pages open without an account and state whether a title is available, so they are a common way to
+test servers. They are wrong in both directions (measured):
 
-Windows leaves connections on the way they were opened. If the VPN starts later, an open browser can go on talking to Netflix
-**around** the VPN, for as long as it keeps using the connection.
+- **False "works":** all six SoftEther addresses passed, yet all refused profile C, and four also refused B.
+- **False "blocked":** one ISP address failed for each of 12 new visitors, yet accepted profiles A and B.
+
+## Your browser can bypass the VPN
+
+An established TCP connection is tied to the address it was opened from. Starting a VPN changes the route for *new*
+connections, but an open browser can go on talking to Netflix **around** the VPN for as long as it reuses an old one. This is what
+Firefox did:
 
 ```mermaid
 sequenceDiagram
-    participant B as Browser, already open
+    participant B as Firefox, already open
     participant N as Netflix
-    B->>N: Connection opened from the real address
+    B->>N: Opens a connection from the real address
     Note over B,N: The VPN connects
-    B->>N: Same connection, still the real address
-    Note over B: Refresh, new tab: same connection
-    B->>N: Same connection, still the real address
-    Note over B: Browser closed and opened again
-    B->>N: New connection, through the VPN
+    B->>N: Reuses it: Netflix sees the real address
+    Note over B: Refresh or new tab
+    B->>N: Reuses it: Netflix sees the real address
+    Note over B: Browser restarted
+    B->>N: New connection: Netflix sees the VPN address
 ```
 
-- **Firefox** kept its connection to Netflix for as long as we watched, also after a refresh. **Chrome** moved to the VPN
-  within seconds.
-- **Idle pages** moved by themselves, because their connections had ended.
-- **Websites with HTTP/3** are a special case. Their traffic does move into the VPN, but the website may still believe in the
-  old address until the browser is restarted. Netflix's website used HTTP/2 in our tests.
+- **Firefox** kept its connection for as long as we watched, even after a refresh. **Chrome** moved to the VPN within 10 seconds.
+- **Idle pages** came through the VPN in both browsers, because their connections had already ended.
+- **HTTP/3** is a special case. Its traffic does move into the VPN, but a website may go on reporting the address from the start
+  of the connection until the browser is restarted. We saw this with Cloudflare; Netflix's website used HTTP/2 in our tests.
 
-This explains an old trick: when nothing helped, restarting the computer did. It ended the old connections, and so does
-restarting the browser.
+This also explains why restarting the computer is such a persistent tip: it ends old connections. Restarting the browser is enough.
 
 ## What probably isn't used
 
-A page can see your time zone, language, screen and, if WebRTC leaks, your real address. We found no refusal that needs any of
-these to be explained:
+A web page can read your time zone, language and screen size and, if WebRTC leaks, your real address. No refusal we saw requires
+any of these as an explanation:
 
-- Profiles got different answers in the *same* browser, where all of this was the same.
-- A script without any browser, using a session's cookies, got the same answer as Firefox on 3 of 3 servers.
+- Profiles got different answers in the *same* browser, where all of these were identical.
+- A script using a session's cookies, with no browser at all, got the same answer as Firefox on 3 of 3 servers.
 
-That doesn't prove that Netflix never uses them, and its apps for TVs and phones may differ.
+This doesn't prove that Netflix never uses them, and its apps for TVs and phones may behave differently.
 
-## Not known
+## Open questions
 
-- How a profile gets its tolerance, and whether it changes
-- How long an answer is remembered (at least for the quarter of an hour that we checked)
-- How the player learns that the address changed
-- Whether plans with ads are treated differently
-- Whether this is the same in Netflix's apps for TVs and phones
+- What determines which addresses refuse a profile, and does it change over time?
+- How long does Netflix remember an answer? At least a quarter of an hour, which is as long as we checked.
+- How does the player learn that the address has changed?
+- Are ad-supported plans treated differently?
+- Do the apps for TVs and phones behave the same way?
 
 ## Sources
 
 | Source | Used for |
 |---|---|
-| Netflix: [Watching through a VPN](https://help.netflix.com/en/node/114701), [VPN or proxy error](https://help.netflix.com/en/node/277), [Terms](https://help.netflix.com/legal/termsofuse) | What Netflix says itself |
-| Khan and others: [Stranger VPNs](https://www.jvdham.nl/research/publications/2303-StrangerVPNs.pdf), PAM 2023 | How commercial VPNs get past the lists |
-| TorrentFreak: [Netflix intensifies "VPN ban"](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/), 2021 | Refusal of home addresses |
+| Netflix: [Watching through a VPN](https://help.netflix.com/en/node/114701), [VPN or proxy error](https://help.netflix.com/en/node/277), [Terms](https://help.netflix.com/legal/termsofuse) | Netflix's own statements |
+| Khan and others: [Stranger VPNs](https://www.jvdham.nl/research/publications/2303-StrangerVPNs.pdf), PAM 2023 | How commercial VPNs evade the lists |
+| TorrentFreak: [Netflix intensifies "VPN ban"](https://torrentfreak.com/netflix-intensifies-vpn-ban-and-targets-residential-ip-addresses-too-210811/), 2021 | Refusal of residential addresses |
 | Surfshark: [Netflix streaming issues](https://support.surfshark.com/hc/en-us/articles/360011843860-How-to-fix-Netflix-streaming-issues) | Refusals that stick to a profile |
 | CheckMyIP: [Netflix proxy problem](https://checkmyip.com/learn/netflix-proxy-problem) | Refusals without a VPN |

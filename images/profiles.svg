@@ -1,247 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="612" height="1100" viewBox="0 0 612 1100" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>Who sees the whole catalogue, by address</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Who sees the whole catalogue, by VPN address</text>
-<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Same browser and same account, a few seconds apart</text>
-<text x="228.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile A</text>
-<text x="332.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile B</text>
-<text x="436.0" y="80" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">Profile C</text>
-<text x="20" y="110" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Addresses of the VPN project, Japan</text>
-<text x="20" y="135" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .234</text>
-<rect x="177" y="119" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="119" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="332.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="385" y="119" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="135" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="161" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .236</text>
-<rect x="177" y="145" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="145" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="145" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="161" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="187" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .238</text>
-<rect x="177" y="171" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="171" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="332.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="385" y="171" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="187" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="213" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .239</text>
-<rect x="177" y="197" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="197" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="332.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="385" y="197" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="213" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="239" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .240</text>
-<rect x="177" y="223" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="223" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="332.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="385" y="223" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="239" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="265" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftEther .244</text>
-<rect x="177" y="249" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="249" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="249" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="265" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="292" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Japan, ordinary internet providers</text>
-<text x="20" y="317" font-size="13" fill="#191919" text-anchor="start" font-weight="400">ICC 1</text>
-<rect x="177" y="301" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="301" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="301" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="317" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="343" font-size="13" fill="#191919" text-anchor="start" font-weight="400">KDDI 2</text>
-<rect x="177" y="327" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="327" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="327" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="343" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="369" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OCN 2</text>
-<rect x="177" y="353" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="353" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="353" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="369" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="395" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OPTAGE 2</text>
-<rect x="177" y="379" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="379" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="379" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="421" font-size="13" fill="#191919" text-anchor="start" font-weight="400">So-net 2</text>
-<rect x="177" y="405" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="405" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="405" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="421" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="447" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 1</text>
-<rect x="177" y="431" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="431" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="431" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="447" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="473" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 4</text>
-<rect x="177" y="457" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="457" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="457" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="473" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="499" font-size="13" fill="#191919" text-anchor="start" font-weight="400">KDDI 1</text>
-<rect x="177" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="483" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="499" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="525" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Netforest 1</text>
-<rect x="177" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="509" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="525" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="551" font-size="13" fill="#191919" text-anchor="start" font-weight="400">NTT-ME 1</text>
-<rect x="177" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="535" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="551" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="577" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OCN 1</text>
-<rect x="177" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="561" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="577" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="603" font-size="13" fill="#191919" text-anchor="start" font-weight="400">OPTAGE 1</text>
-<rect x="177" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="587" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="603" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="629" font-size="13" fill="#191919" text-anchor="start" font-weight="400">So-net 1</text>
-<rect x="177" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="613" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="629" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="655" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 2</text>
-<rect x="177" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="639" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="655" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="681" font-size="13" fill="#191919" text-anchor="start" font-weight="400">SoftBank 3</text>
-<rect x="177" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="665" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="681" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="707" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Japan 1</text>
-<rect x="177" y="691" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="707" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="691" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="707" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="691" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="707" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="733" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Japan 2</text>
-<rect x="177" y="717" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="733" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="717" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="733" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="717" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="733" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="759" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Japan 3</text>
-<rect x="177" y="743" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="759" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="743" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="759" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="743" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="759" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="786" font-size="12" fill="#666666" text-anchor="start" font-weight="400">South Korea, ordinary internet providers</text>
-<text x="20" y="811" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 1</text>
-<rect x="177" y="795" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="811" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="795" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="811" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="795" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="811" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="837" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 2</text>
-<rect x="177" y="821" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="837" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="821" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="837" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="821" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="837" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="863" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 3</text>
-<rect x="177" y="847" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="863" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="847" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="863" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="847" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="863" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="889" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 4</text>
-<rect x="177" y="873" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="889" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="873" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="889" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="873" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="889" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="915" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 5</text>
-<rect x="177" y="899" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="228.0" y="915" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<rect x="281" y="899" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="915" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="899" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="915" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="941" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 6</text>
-<rect x="177" y="925" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="941" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="925" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="941" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="925" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="941" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="967" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Korea 7</text>
-<rect x="177" y="951" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="967" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="951" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="967" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="951" width="102" height="24" rx="4" fill="#dc3c3d"/>
-<text x="436.0" y="967" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✕ refused</text>
-<text x="20" y="994" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Other countries, ordinary internet providers</text>
-<text x="20" y="1019" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Thailand 1</text>
-<rect x="177" y="1003" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="1019" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="1003" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="1019" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="1003" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="1019" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="1045" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Mexico 1</text>
-<rect x="177" y="1029" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="1045" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="1029" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="1045" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="1029" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="1045" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<text x="20" y="1071" font-size="13" fill="#191919" text-anchor="start" font-weight="400">France 1</text>
-<rect x="177" y="1055" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="228.0" y="1071" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="281" y="1055" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="332.0" y="1071" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text>
-<rect x="385" y="1055" width="102" height="24" rx="4" fill="#0aac23"/>
-<text x="436.0" y="1071" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">✓ all</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="275" viewBox="0 0 896 275" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>Which profiles each address accepted</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Addresses refuse different sets of profiles</text>
+<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">One column per address (34), one row per profile</text>
+<rect x="492" y="38" width="18" height="18" rx="3" fill="#257de0"/>
+<text x="516" y="52" font-size="13" fill="#191919" text-anchor="start" font-weight="400">accepted: full catalogue</text>
+<rect x="672.75" y="38.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M677.5 43.5L684.5 50.5M684.5 43.5L677.5 50.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text x="696" y="52" font-size="13" fill="#191919" text-anchor="start" font-weight="400">refused: originals only</text>
+<text x="20" y="126" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile A</text>
+<text x="20" y="147" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile B</text>
+<text x="20" y="168" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile C</text>
+<text x="92" y="92" font-size="12" fill="#666666" text-anchor="start" font-weight="400">VPN operator, Japan</text>
+<path d="M92 100H215" stroke="#c2c2c2"/>
+<rect x="92" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="92.75" y="133.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M97.5 138.5L104.5 145.5M104.5 138.5L97.5 145.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="92.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M97.5 159.5L104.5 166.5M104.5 159.5L97.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(105 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .234</text>
+<rect x="113" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="113.75" y="133.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M118.5 138.5L125.5 145.5M125.5 138.5L118.5 145.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="113.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M118.5 159.5L125.5 166.5M125.5 159.5L118.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(126 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .238</text>
+<rect x="134" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="134.75" y="133.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M139.5 138.5L146.5 145.5M146.5 138.5L139.5 145.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="134.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M139.5 159.5L146.5 166.5M146.5 159.5L139.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(147 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .239</text>
+<rect x="155" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="155.75" y="133.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M160.5 138.5L167.5 145.5M167.5 138.5L160.5 145.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="155.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M160.5 159.5L167.5 166.5M167.5 159.5L160.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(168 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .240</text>
+<rect x="176" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="176" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="176.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M181.5 159.5L188.5 166.5M188.5 159.5L181.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(189 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .236</text>
+<rect x="197" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="197" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="197.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M202.5 159.5L209.5 166.5M209.5 159.5L202.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(210 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftEther .244</text>
+<text x="238" y="92" font-size="12" fill="#666666" text-anchor="start" font-weight="400">ISPs, Japan</text>
+<path d="M238 100H613" stroke="#c2c2c2"/>
+<rect x="238.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M243.5 117.5L250.5 124.5M250.5 117.5L243.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="238" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="238.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M243.5 159.5L250.5 166.5M250.5 159.5L243.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(251 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Japan 1</text>
+<rect x="259.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M264.5 117.5L271.5 124.5M271.5 117.5L264.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="259" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="259.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M264.5 159.5L271.5 166.5M271.5 159.5L264.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(272 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Japan 2</text>
+<rect x="280" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="280" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="280.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M285.5 159.5L292.5 166.5M292.5 159.5L285.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(293 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">ICC 1</text>
+<rect x="301" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="301" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="301.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M306.5 159.5L313.5 166.5M313.5 159.5L306.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(314 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">KDDI 2</text>
+<rect x="322" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="322" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="322.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M327.5 159.5L334.5 166.5M334.5 159.5L327.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(335 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">OCN 2</text>
+<rect x="343" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="343" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="343.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M348.5 159.5L355.5 166.5M355.5 159.5L348.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(356 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">OPTAGE 2</text>
+<rect x="364" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="364" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="364.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M369.5 159.5L376.5 166.5M376.5 159.5L369.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(377 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">So-net 2</text>
+<rect x="385" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="385" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="385.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M390.5 159.5L397.5 166.5M397.5 159.5L390.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(398 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftBank 1</text>
+<rect x="406" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="406" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="406.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M411.5 159.5L418.5 166.5M418.5 159.5L411.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(419 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftBank 4</text>
+<rect x="427" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="427" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="427" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(440 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">KDDI 1</text>
+<rect x="448" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="448" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="448" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(461 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Netforest 1</text>
+<rect x="469" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="469" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="469" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(482 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">NTT-ME 1</text>
+<rect x="490" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="490" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="490" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(503 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">OCN 1</text>
+<rect x="511" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="511" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="511" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(524 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">OPTAGE 1</text>
+<rect x="532" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="532" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="532" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(545 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">So-net 1</text>
+<rect x="553" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="553" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="553" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(566 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftBank 2</text>
+<rect x="574" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="574" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="574" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(587 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">SoftBank 3</text>
+<rect x="595" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="595" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="595" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(608 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Japan 3</text>
+<text x="636" y="92" font-size="12" fill="#666666" text-anchor="start" font-weight="400">ISPs, South Korea</text>
+<path d="M636 100H780" stroke="#c2c2c2"/>
+<rect x="636.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M641.5 117.5L648.5 124.5M648.5 117.5L641.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="636" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="636.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M641.5 159.5L648.5 166.5M648.5 159.5L641.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(649 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 1</text>
+<rect x="657.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M662.5 117.5L669.5 124.5M669.5 117.5L662.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="657" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="657.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M662.5 159.5L669.5 166.5M669.5 159.5L662.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(670 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 3</text>
+<rect x="678.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M683.5 117.5L690.5 124.5M690.5 117.5L683.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="678" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="678.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M683.5 159.5L690.5 166.5M690.5 159.5L683.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(691 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 4</text>
+<rect x="699.75" y="112.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M704.5 117.5L711.5 124.5M711.5 117.5L704.5 124.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="699" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="699.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M704.5 159.5L711.5 166.5M711.5 159.5L704.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(712 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 5</text>
+<rect x="720" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="720" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="720.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M725.5 159.5L732.5 166.5M732.5 159.5L725.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(733 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 2</text>
+<rect x="741" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="741" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="741.75" y="154.75" width="16.5" height="16.5" rx="3" fill="#ffffff" stroke="#dc3c3d" stroke-width="1.5"/><path d="M746.5 159.5L753.5 166.5M753.5 159.5L746.5 166.5" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="round"/>
+<text transform="translate(754 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 7</text>
+<rect x="762" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="762" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="762" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(775 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Korea 6</text>
+<text x="803" y="92" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Other ISPs</text>
+<path d="M803 100H863" stroke="#c2c2c2"/>
+<rect x="803" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="803" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="803" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(816 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Thailand 1</text>
+<rect x="824" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="824" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="824" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(837 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">Mexico 1</text>
+<rect x="845" y="112" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="845" y="133" width="18" height="18" rx="3" fill="#257de0"/>
+<rect x="845" y="154" width="18" height="18" rx="3" fill="#257de0"/>
+<text transform="translate(858 183) rotate(-90)" font-size="11" fill="#666666" text-anchor="end">France 1</text></svg>

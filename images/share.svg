@@ -1,12 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>How often each profile was let in</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How often each profile was let in</text>
-<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">The same 34 VPN addresses for all three, in five countries</text>
-<text x="20" y="90" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile A</text>
-<path d="M100 74h308.94117647058823a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
-<text x="422.94117647058823" y="90" font-size="13" fill="#191919" text-anchor="start" font-weight="600">28 of 34</text>
-<text x="20" y="130" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile B</text>
-<path d="M100 114h331.29411764705884a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
-<text x="445.29411764705884" y="130" font-size="13" fill="#191919" text-anchor="start" font-weight="600">30 of 34</text>
-<text x="20" y="170" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Profile C</text>
-<path d="M100 154h141.2941176470588a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H100z" fill="#257de0"/>
-<text x="255.2941176470588" y="170" font-size="13" fill="#191919" text-anchor="start" font-weight="600">13 of 34</text>
-<path d="M100 64V188" stroke="#c2c2c2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="212" viewBox="0 0 828 212" role="img" font-family="system-ui, Segoe UI, sans-serif"><title>Share of addresses that accepted each profile</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="30" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Which profile works depends on whose address it is</text>
+<text x="20" y="51" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Share of addresses that accepted each profile, 34 addresses tested with all three</text>
+<text x="20" y="118" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile A</text>
+<text x="20" y="150" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile B</text>
+<text x="20" y="182" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Profile C</text>
+<text x="92" y="84" font-size="12" fill="#666666" text-anchor="start" font-weight="400">VPN operator, Japan</text>
+<path d="M92 96V194" stroke="#c2c2c2"/>
+<path d="M92 103h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H92z" fill="#257de0"/>
+<text x="200.0" y="118" font-size="13" fill="#191919" text-anchor="start" font-weight="400">6 of 6</text>
+<path d="M92 135h29.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H92z" fill="#257de0"/>
+<text x="133.3" y="150" font-size="13" fill="#191919" text-anchor="start" font-weight="400">2 of 6</text>
+<text x="100.0" y="182" font-size="13" fill="#191919" text-anchor="start" font-weight="400">0 of 6</text>
+<text x="276" y="84" font-size="12" fill="#666666" text-anchor="start" font-weight="400">ISPs, Japan</text>
+<path d="M276 96V194" stroke="#c2c2c2"/>
+<path d="M276 103h84.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H276z" fill="#257de0"/>
+<text x="372.9" y="118" font-size="13" fill="#191919" text-anchor="start" font-weight="400">16 of 18</text>
+<path d="M276 135h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H276z" fill="#257de0"/>
+<text x="384.0" y="150" font-size="13" fill="#191919" text-anchor="start" font-weight="400">18 of 18</text>
+<path d="M276 167h46.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H276z" fill="#257de0"/>
+<text x="334.0" y="182" font-size="13" fill="#191919" text-anchor="start" font-weight="400">9 of 18</text>
+<text x="460" y="84" font-size="12" fill="#666666" text-anchor="start" font-weight="400">ISPs, South Korea</text>
+<path d="M460 96V194" stroke="#c2c2c2"/>
+<path d="M460 103h38.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H460z" fill="#257de0"/>
+<text x="510.9" y="118" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3 of 7</text>
+<path d="M460 135h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H460z" fill="#257de0"/>
+<text x="568.0" y="150" font-size="13" fill="#191919" text-anchor="start" font-weight="400">7 of 7</text>
+<path d="M460 167h10.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H460z" fill="#257de0"/>
+<text x="482.3" y="182" font-size="13" fill="#191919" text-anchor="start" font-weight="400">1 of 7</text>
+<text x="644" y="84" font-size="12" fill="#666666" text-anchor="start" font-weight="400">ISPs, other countries</text>
+<path d="M644 96V194" stroke="#c2c2c2"/>
+<path d="M644 103h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H644z" fill="#257de0"/>
+<text x="752.0" y="118" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3 of 3</text>
+<path d="M644 135h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H644z" fill="#257de0"/>
+<text x="752.0" y="150" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3 of 3</text>
+<path d="M644 167h96.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4H644z" fill="#257de0"/>
+<text x="752.0" y="182" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3 of 3</text></svg>
